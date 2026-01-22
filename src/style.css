@@ -8,16 +8,159 @@
   --font-family: Arial, sans-serif;
 }
 
-/* CSS Reset */
-
+/* Reset */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-ul {
-  list-style: none;
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-background);
+  padding: 20px;
 }
 
-/* TODO: Add your styles here */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+
+h3.event-details {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+form {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: var(--color-form-background);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  margin: 0 auto;
+}
+
+label {
+  font-weight: bold;
+  color: #555;
+}
+
+input,
+textarea,
+select {
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  width: 100%;
+}
+
+button.rsvp-button {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 18px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button.rsvp-button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+/* Light blue line under RSVP title */
+.rsvp-title {
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-primary);
+  margin-bottom: 30px;
+}
+
+fieldset legend {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+fieldset .option {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+fieldset {
+  padding: 15px;
+  margin: 20px 0;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+fieldset label {
+  margin: 0;
+}
+
+/* Legend styling */
+fieldset legend {
+  padding: 0 10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  padding: 0;
+  margin: 0;
+}
+
+fieldset .option label {
+  font-weight: normal;
+}
+
+label[for="notes"] {
+  font-weight: bold;
+}
+
+#notes {
+  border: 2px solid var #333;
+}
